@@ -1,0 +1,6 @@
+# Yalnızca bu bilgisayarda kalan çalışma notları
+decisions.md
+findings.md
+docs/
+.claude/
+node_modules/

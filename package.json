@@ -1,0 +1,2 @@
+{ "name": "kara-elmas", "private": true, "type": "module",
+  "scripts": { "start": "node serve.mjs", "test": "node --test tests/" } }

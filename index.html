@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iconium — Ahmet Kasım Tekfidan</title>
+<meta name="description" content="Ahmet Kasım Tekfidan'ın portfolyosu: The Gaca takımıyla geliştirilen elektrikli ve otonom araçlar, ödüller ve bağlantılar.">
+<link rel="canonical" href="https://ahmetkasimtekfidan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Iconium — Ahmet Kasım Tekfidan">
+<meta property="og:description" content="Gömülü sistemler, elektrikli ve otonom araçlar. Oynanabilir piksel portfolyo.">
+<meta property="og:url" content="https://ahmetkasimtekfidan.github.io/">
+<meta name="theme-color" content="#0a090c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%230a090c' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23dba83a' d='M3 1h2v1h1v1h1v2H6v1H5v1H3V6H2V5H1V3h1V2h1z'/%3E%3Cpath fill='%230a090c' d='M3 3h2v2H3z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/jacquard-24-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<a class="atla" href="#hakkimda">İçeriğe geç</a>
+<div id="page">
+<canvas id="world" aria-hidden="true"></canvas>
+
+<nav class="ust hud" aria-label="Bölümler">
+  <a href="#hakkimda">Hakkımda</a><a href="#projeler">Projeler</a><a href="#oduller">Ödüller</a><a href="#sertifikalar">Sertifikalar</a><a href="#iletisim">İletişim</a>
+  <span class="oyun-dugmeleri"><button type="button" id="duraklat">Duraklat</button><button type="button" id="ses" aria-pressed="false">Ses: kapalı</button></span>
+</nav>
+
+<main>
+<section id="kapi">
+  <h1 id="ad" aria-label="Iconium"><span aria-hidden="true">Iconium</span></h1>
+  <p class="isim">Ahmet Kasım Tekfidan</p>
+  <p class="alt">Gömülü sistemler, elektrikli ve otonom araçlar. The Gaca takımı, Zonguldak.</p>
+  <p class="yol"><a class="dugme" href="#projeler">Projelere in</a> <a class="dugme ikinci" href="#iletisim">Bana ulaş</a></p>
+  <p class="ipucu bekle">Sisteminde animasyonlar kapalı, bu yüzden oyun duruyor. <button type="button" id="baslat">Oyunu başlat</button></p>
+  <p class="ipucu oyna"><span class="fare"><kbd>A</kbd> <kbd>D</kbd> yürü, <kbd>W</kbd> uç, tıkla: büyü yap. Buradaki her piksel yanar, akar, yıkılır.</span><span class="dokun">Boş bir yere dokun: büyü yap. Buradaki her piksel yanar, akar, yıkılır.</span></p>
+</section>
+
+<section id="hakkimda">
+  <article class="kart sol genis" data-solid>
+    <h2>Hakkımda</h2>
+    <p>Zonguldak Fen Lisesi ve Prof. Dr. Şaban Teoman Duralı Bilim ve Sanat Merkezi öğrencisiyim. The Gaca takımında, Mustafa Yılmaz Gömülü Sistem Teknolojileri Uygulama Merkezi'ndeki atölyede elektrikli ve otonom araçlar geliştiriyoruz.</p>
+    <p>2025 yarış sezonunda takımın gömülü sistemler kaptanıydım, 2026 elektrikli araç yarışlarına takım kaptanı olarak katıldım. Takım, adını kentin en eski yerleşim yeri olan Gaca'dan alıyor.</p>
+  </article>
+  <blockquote class="kart sag dar" data-solid>
+    <p>“Özgür ve özverili çalışmak başarıyı getiriyor. İyi ki bu atölyeyi seçmişim.”</p>
+    <footer><a href="https://www.zhaber.com.tr/the-gaca-tubitaktan-odullerle-dondu" target="_blank" rel="noopener">Z Haber röportajı, Eylül 2025</a></footer>
+  </blockquote>
+  <div class="kart sol dar" data-solid>
+    <h3>Çalıştığım alanlar</h3>
+    <ul class="alanlar"><li>Gömülü sistemler</li><li>Elektrikli araç</li><li>Otonom sürüş</li><li>Araç simülasyonu</li></ul>
+  </div>
+  <div class="kart sag genis" data-solid>
+    <h3>Görevlerim</h3>
+    <ul class="sicil">
+      <li><span class="tarih">Eylül 2025 - bugün</span>The Gaca, geliştirme ekibi lideri</li>
+      <li><span class="tarih">Eylül 2024 - Eylül 2025</span>The Gaca, gömülü yazılım geliştirici (stajyer)</li>
+    </ul>
+  </div>
+  <div class="kart sol dar" data-solid>
+    <h3>Okullarım</h3>
+    <ul class="sicil">
+      <li><span class="tarih">2024 - 2028</span>Zonguldak Fen Lisesi</li>
+      <li><span class="tarih">2017 - 2028</span>Prof. Dr. Şaban Teoman Duralı Bilim ve Sanat Merkezi, bilişim</li>
+    </ul>
+  </div>
+  <div class="kart sag dar" data-solid>
+    <h3>Gönüllülük</h3>
+    <ul class="sicil">
+      <li><span class="tarih">Ekim - Kasım 2026</span>COP31 Türkiye, proje gönüllüsü</li>
+      <li><span class="tarih">Mart 2025 - Ocak 2026</span>GençTek, proje yönetimi</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projeler">
+  <h2 class="baslik">Projeler</h2>
+  <article class="kart sag genis" data-solid>
+    <p class="tarih">2026</p>
+    <h3>O Gaca Robotaksi</h3>
+    <p>TEKNOFEST Robotaksi yarışması için özgün binek otonom araç. Araçta 1 lidar, 3 kamera ve GPS var; ön ve arka direksiyon birbirinden bağımsız döner ve takımın geliştirdiği algoritmayla kontrol edilir.</p>
+    <p>502 takımdan finale kalan 28 ekip arasındaydık ve teknik kontrolü geçen tek lise takımı olduk.</p>
+    <p class="linkler"><a href="https://www.dha.com.tr/foto-galeri/teknofestte-direksiyonu-kirilinca-tamir-eden-o-gacaya-en-iyi-takim-ruhu-odulu-2951364" target="_blank" rel="noopener">DHA haberi</a> <a href="https://yerel-haberler.haberturk.com/zonguldak-haberleri/teknofeste-katildiklari-araclarindaki-teknik-sorunu-dayanismayla-cozen-ekip-odul-almanin-42566677" target="_blank" rel="noopener">AA haberi</a> <a href="https://www.trthaber.com/foto-galeri/teknofeste-katildiklari-araclarindaki-teknik-sorunu-dayanismayla-cozen-ekip-odul-almanin-gururunu-yasiyor/78442.html" target="_blank" rel="noopener">TRT Haber</a></p>
+  </article>
+  <article class="kart sol dar" data-solid>
+    <p class="tarih">2026</p>
+    <h3>The Gaca, Elektromobil</h3>
+    <p>TÜBİTAK Uluslararası Elektrikli Araç Yarışları için hazırladığımız araç. Lise ve üniversite takımlarının birlikte yarıştığı Elektromobil kategorisinde finale kaldık; takım kaptanı bendim.</p>
+    <p class="linkler"><a href="https://drdogrulama.sanayi.gov.tr/tr/verify/51572354183481/" target="_blank" rel="noopener">Finalist belgesi</a> <a href="https://drdogrulama.sanayi.gov.tr/tr/verify/06198328808570/" target="_blank" rel="noopener">Kaptanlık belgesi</a></p>
+  </article>
+  <article class="kart sag genis" data-solid>
+    <p class="tarih">2025</p>
+    <h3>MGaca: Otonom Araçlar İçin Elektronik ve Yazılım Geliştirme Sistemi</h3>
+    <p>Yazılım ve donanım hatalarını gerçek araca geçmeden, güvenli ve düşük maliyetli bir ortamda yakalayan test sistemi. Yönlendirme, hız kontrolü, batarya yönetimi, engel algılama ve rota takibi aynı düzenekte denenir.</p>
+    <p class="linkler"><a href="https://www.meb.gov.tr/lise-ogrencileri-otonom-araclarin-yazilim-hatalarini-tespit-eden-sistem-gelistirdi/duyuru/39105/tr" target="_blank" rel="noopener">MEB haberi</a> <a href="https://www.trthaber.com/haber/bilim-teknoloji/lise-ogrencileri-otonom-araclarin-yazilim-hatalarini-tespit-eden-sistem-gelistirdi-927171.html" target="_blank" rel="noopener">TRT Haber</a></p>
+  </article>
+  <article class="kart sol dar" data-solid>
+    <p class="tarih">2025</p>
+    <h3>The Gaca elektrikli aracı</h3>
+    <p>TÜBİTAK Efficiency Challenge aracı. Mekaniği, elektroniği ve yazılımı takım tarafından geliştirildi; ben gömülü sistemler kaptanıydım.</p>
+    <p class="linkler"><a href="https://www.safakgazete.com/the-gaca-odulle-dondu" target="_blank" rel="noopener">Şafak Gazetesi</a></p>
+  </article>
+  <article class="kart sag dar" data-solid>
+    <p class="tarih">2024</p>
+    <h3>Elektrikli Araç, Yazılım ve Donanım Geliştirme Simülatörü</h3>
+    <p>Elektrikli araç yazılımı ve donanımı geliştirmek için hazırladığımız simülatör.</p>
+    <p class="linkler"><a href="https://zonguldak.meb.gov.tr/www/vii-uluslararasi-ar-ge-proje-pazarinda-mustafa-yilmaz-gomulu-sistem-teknolojileri-uygulama-merkezi-grubu-ogrencilerimizden-ucunculuk-basarisi/icerik/3999" target="_blank" rel="noopener">Zonguldak MEB</a></p>
+  </article>
+  <article class="kart orta" data-solid>
+    <h3>Takımın açık kaynak atölyesi</h3>
+    <p>Bu depolar The Gaca takımının ortak çalışmasıdır.</p>
+    <ul class="depolar">
+      <li><a href="https://github.com/TheGaca/su_alti_rov" target="_blank" rel="noopener">su_alti_rov</a><span>ESP32 tabanlı, 8 motorlu su altı aracı ve Qt/C++ kontrol arayüzü</span></li>
+      <li><a href="https://github.com/TheGaca/Gps-and-Mapping" target="_blank" rel="noopener">Gps-and-Mapping</a><span>RTK GPS ile parkur haritası ve Pure Pursuit sürüşü</span></li>
+      <li><a href="https://github.com/TheGaca/rslidar16p-and-mapping" target="_blank" rel="noopener">rslidar16p-and-mapping</a><span>ROS 2 ve KISS-ICP ile lidar haritalama kılavuzu</span></li>
+      <li><a href="https://github.com/TheGaca/Autoware-and-AWSIM" target="_blank" rel="noopener">Autoware-and-AWSIM</a><span>Otonom sürüş simülasyonu kurulum rehberi</span></li>
+      <li><a href="https://github.com/TheGaca/atolye-gaca" target="_blank" rel="noopener">atolye-gaca</a><span>Atölye envanter sistemi: FastAPI, Next.js, PostgreSQL</span></li>
+    </ul>
+  </article>
+</section>
+
+<section id="oduller">
+  <h2 class="baslik">Ödüller</h2>
+  <ol class="zaman">
+    <li class="kart sol dar" data-solid><p class="tarih">Eylül 2026</p><h3>En İyi Takım Ruhu</h3><p>TEKNOFEST Uluslararası Robotaksi Binek Otonom Araç Yarışması, özgün araç kategorisi. Kırılan arka direksiyonu üç saatte değiştirip teknik kontrole yetiştik.</p><p class="linkler"><a href="https://zonguldakarge.meb.gov.tr/www/teknofest-2026-uluslararasi-robotaksi-binek-otonom-arac-yarismasi-ozgun-arac-kategorisinde-en-iyi-takim-ruhu-odulu-alan-takim-o-gaca-takimi/icerik/423/tr" target="_blank" rel="noopener">Zonguldak MEB Ar-Ge</a></p></li>
+    <li class="kart sag dar" data-solid><p class="tarih">Haziran 2026</p><h3>TEKNOFEST Türkiye birincisi</h3><p>Zonguldak'ın 2025-2026 başarı töreninde takımla birlikte Türkiye birincileri arasında ödül aldık.</p><p class="linkler"><a href="https://www.elmas67.com/zonguldakin-gururlari-odullendirildi" target="_blank" rel="noopener">Elmas TV</a></p></li>
+    <li class="kart sol dar" data-solid><p class="tarih">Kasım 2025</p><h3>Lise kategorisi birinciliği</h3><p>Bartın Üniversitesi 8. Uluslararası Ar-Ge Proje Pazarı. Altı ülkeden 539 proje arasında.</p><p class="linkler"><a href="https://www.aksiyon.com.tr/baru-nun-8-uluslararasi-ar-ge-proje-pazari-nda-9-proje-odullendirildi-217138" target="_blank" rel="noopener">Aksiyon haberi</a></p></li>
+    <li class="kart sag dar" data-solid><p class="tarih">Eylül 2025</p><h3>İki birincilik, bir ikincilik</h3><p>TÜBİTAK Efficiency Challenge Elektrikli Araç Yarışları, TEKNOFEST kapsamında.</p><p class="linkler"><a href="https://www.zhaber.com.tr/the-gaca-tubitaktan-odullerle-dondu" target="_blank" rel="noopener">Z Haber</a></p></li>
+    <li class="kart sol dar" data-solid><p class="tarih">Kasım 2024</p><h3>Üçüncülük</h3><p>Bartın Üniversitesi VII. Uluslararası Ar-Ge Proje Pazarı. 403 başvuru arasında.</p><p class="linkler"><a href="https://zonguldak.meb.gov.tr/www/vii-uluslararasi-ar-ge-proje-pazarinda-mustafa-yilmaz-gomulu-sistem-teknolojileri-uygulama-merkezi-grubu-ogrencilerimizden-ucunculuk-basarisi/icerik/3999" target="_blank" rel="noopener">Zonguldak MEB</a></p></li>
+  </ol>
+</section>
+
+<section id="sertifikalar">
+  <h2 class="baslik">Sertifikalar</h2>
+  <!-- Yeni sertifika: listenin başına <li class="kart" data-solid><p class="tarih">TARİH</p><h3>AD</h3><p>KURUM</p></li> ekle. -->
+  <ol class="belgeler">
+    <li class="kart" data-solid><p class="tarih">24 Aralık 2026</p><h3>Elektrikli Araç Yarışları, takım kaptanı</h3><p>TÜBİTAK katılım sertifikası. Uluslararası Elektrikli Araç Yarışları, Gebze, 31 Ağustos - 6 Eylül 2026.</p><p class="linkler"><a href="https://drdogrulama.sanayi.gov.tr/tr/verify/06198328808570/" target="_blank" rel="noopener" aria-label="Belgeyi doğrula: Elektrikli Araç Yarışları, takım kaptanı, 24 Aralık 2026">Belgeyi doğrula</a></p></li>
+    <li class="kart" data-solid><p class="tarih">23 Aralık 2026</p><h3>Robotaksi, takım üyesi</h3><p>TÜBİTAK katılım sertifikası. Robotaksi Binek Otonom Araç Yarışması, Kocaeli, 23-26 Ağustos 2026.</p><p class="linkler"><a href="https://drdogrulama.sanayi.gov.tr/tr/verify/58900094745372/" target="_blank" rel="noopener" aria-label="Belgeyi doğrula: Robotaksi, takım üyesi, 23 Aralık 2026">Belgeyi doğrula</a></p></li>
+    <li class="kart" data-solid><p class="tarih">19 Kasım 2026</p><h3>Elektromobil finalisti</h3><p>TEKNOFEST Başarı Sertifikası. 2026 Uluslararası Elektrikli Araç Yarışları, Elektromobil kategorisi.</p><p class="linkler"><a href="https://drdogrulama.sanayi.gov.tr/tr/verify/51572354183481/" target="_blank" rel="noopener" aria-label="Belgeyi doğrula: Elektromobil finalisti, 19 Kasım 2026">Belgeyi doğrula</a></p></li>
+    <li class="kart" data-solid><p class="tarih">19 Kasım 2026</p><h3>Robotaksi finalisti</h3><p>TEKNOFEST Başarı Sertifikası. 2026 Robotaksi Binek Otonom Araç Yarışması, özgün araç kategorisi.</p><p class="linkler"><a href="https://drdogrulama.sanayi.gov.tr/tr/verify/36829574874880/" target="_blank" rel="noopener" aria-label="Belgeyi doğrula: Robotaksi finalisti, 19 Kasım 2026">Belgeyi doğrula</a></p></li>
+    <li class="kart" data-solid><p class="tarih">Ekim 2026</p><h3>Ulusal Gençlik İklim Çalıştayları</h3><p>COP31 Türkiye.</p></li>
+    <li class="kart" data-solid><p class="tarih">17 Kasım 2025</p><h3>Efficiency Challenge finalisti</h3><p>TEKNOFEST Başarı Sertifikası. 2025 Liseler Arası Efficiency Challenge Elektrikli Araç Yarışları.</p><p class="linkler"><a href="https://drdogrulama.sanayi.gov.tr/tr/verify/77552385285683/" target="_blank" rel="noopener" aria-label="Belgeyi doğrula: Efficiency Challenge finalisti, 17 Kasım 2025">Belgeyi doğrula</a></p></li>
+    <li class="kart" data-solid><p class="tarih">17 Kasım 2025</p><h3>Robotaksi finalisti</h3><p>TEKNOFEST Başarı Sertifikası. 2025 Robotaksi Binek Otonom Araç Yarışması, özgün araç kategorisi.</p><p class="linkler"><a href="https://drdogrulama.sanayi.gov.tr/tr/verify/27036866343120/" target="_blank" rel="noopener" aria-label="Belgeyi doğrula: Robotaksi finalisti, 17 Kasım 2025">Belgeyi doğrula</a></p></li>
+    <li class="kart" data-solid><p class="tarih">Kasım 2025</p><h3>Ar-Ge Proje Pazarı birinciliği</h3><p>Bartın Üniversitesi 8. Uluslararası Ar-Ge Proje Pazarı.</p><p class="linkler"><a href="https://www.bartin.edu.tr/haberler/baru8.uluslararasiargeprojepazarindaodullersahiplerinibuldu.html" target="_blank" rel="noopener">Bartın Üniversitesi</a></p></li>
+    <li class="kart" data-solid><p class="tarih">Mart 2025</p><h3>Proje Yönetimi</h3><p>GençTek. Ocak 2026'ya kadar geçerliydi.</p></li>
+    <li class="kart" data-solid><p class="tarih">Kasım 2024</p><h3>Ar-Ge Proje Pazarı üçüncülüğü</h3><p>Bartın Üniversitesi 7. Uluslararası Ar-Ge Proje Pazarı.</p><p class="linkler"><a href="https://zonguldakarge.meb.gov.tr/www/vii-uluslararasi-ar-ge-proje-pazari039nda-mustafa-yilmaz-gomulu-sistem-teknolojileri-uygulama-merkezi-grubu-ogrencilerimizden-ucunculuk-basarisi/icerik/205" target="_blank" rel="noopener">Zonguldak MEB Ar-Ge</a></p></li>
+  </ol>
+</section>
+
+<section id="iletisim">
+  <h2 class="baslik">Bana ulaş</h2>
+  <div class="kapilar">
+    <a class="kart kapi-link" data-solid href="https://www.linkedin.com/in/ahmetkas%C4%B1m/" target="_blank" rel="noopener"><strong>LinkedIn</strong><span>Mesaj gönder</span></a>
+    <a class="kart kapi-link" data-solid href="https://github.com/AhmetKasimTekfidan" target="_blank" rel="noopener"><strong>GitHub</strong><span>AhmetKasimTekfidan</span></a>
+    <a class="kart kapi-link" data-solid href="https://www.instagram.com/kasimpati_42" target="_blank" rel="noopener"><strong>Instagram</strong><span>@kasimpati_42</span></a>
+  </div>
+</section>
+</main>
+</div>
+
+<div class="alt-bar hud" role="toolbar" aria-label="Oyun denetimleri">
+  <div id="buyuler"></div><span id="buyu-adi">Ateş</span>
+  <span class="mum">Mum <b id="mum">0/6</b></span>
+</div>
+<div id="toast" role="status"></div>
+</body>
+</html>
