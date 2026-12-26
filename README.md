@@ -68,14 +68,11 @@ Sayfa aşağı kaydıkça bir katedralin avlusundan Zonguldak'ın kömür madeni
 
 ```mermaid
 flowchart TD
-    A["HTML sayfası<br/>kartlar, yazılar, bağlantılar"] -->|"konum ve boyutlar"| B["Dünya kurucusu<br/>world.js"]
-    B --> C["Piksel simülasyonu<br/>sim.js"]
-    D["Fare, klavye, dokunma"] --> E["Büyüler, karakter, araçlar, düşmanlar"]
-    E <--> C
-    C --> F["WebGL2 çizimi<br/>render.js"]
-    E --> F
-    F --> G["Kartların arkasındaki tuval"]
-    C -->|"ısı, elektrik, sarsıntı"| A
+    A["<b>1. HTML sayfası</b><br/>kartlar, yazılar, bağlantılar"] -->|"konum ve boyutlar"| B["<b>2. Dünya kurucusu</b><br/>world.js"]
+    B -->|"duvarlar, zeminler, eşyalar"| C["<b>3. Piksel simülasyonu</b><br/>sim.js, saniyede 60 adım"]
+    D["Fare, klavye, dokunma"] -->|"büyü ve hareket"| C
+    C --> E["<b>4. WebGL2 çizimi</b><br/>render.js"]
+    C --> F["<b>5. Kartların tepkisi</b><br/>ısınma, elektrik, sarsıntı"]
 ```
 
 ### 1. Sayfa okunur, dünya etrafına kurulur
